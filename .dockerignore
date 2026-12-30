@@ -1,0 +1,7 @@
+data/
+*.sqlite*
+*.db*
+.env
+.git
+.venv
+.streamlit/secrets.toml
